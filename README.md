@@ -23,6 +23,12 @@ The station samples both sensors and refreshes the display every 15 minutes by d
 | External DHT22 | DATA GPIO14, common GND, 3.3 V supply. Use a data pull-up to 3.3 V if absent from the module |
 | Battery monitor | ADC GPIO3, enable GPIO43, divider ×2 |
 
+### DHT22 wiring
+
+![Left row of the empty Ra-02 footprint, pads 2 GND, 3 +3.3 V, 6 DATA GPIO14](docs/dht22-wiring.jpg)
+
+Count down the **left row** from the top, including unused pads. Connect − to pad 2, + to pad 3 and OUT to pad 6 (DIO1, GPIO14).
+
 [Board, battery and sensor photos](docs/Hardware.md)
 
 Check the pinout before flashing. GPIO47 controls external power. GPIO14 and GPIO47 overlap with LoRa functions on other variants. Use only the matching board with flash encryption and Secure Boot disabled.

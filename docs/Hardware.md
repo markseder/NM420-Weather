@@ -10,6 +10,12 @@ The three buttons at the top are BOOT, USER and RESET, left to right. Look for *
 
 Сверху слева направо расположены BOOT, USER и RESET. На свободной площадке LoRa найдите **DIO1 / IO14**. GPIO47 управляет включением питания. Питать от него датчик напрямую нельзя.
 
+## DHT22 · Ra-02
+
+![2 GND, 3 +3.3 V, 6 DATA GPIO14](dht22-wiring.jpg)
+
+Count from the top of the left row, including unused pads. Считайте сверху вниз по левому ряду, включая незадействованные контакты. [Ra-02 pinout / Распиновка, p. 10](https://make.net.za/wp-content/datasheets/Ai-Thinker%20Ra-02%20Datasheet%20v1%20-%20English.pdf#page=10).
+
 | DHT22 module · Модуль DHT22 | 603040 · 3.7 V · 700 mAh |
 |:--|:--|
 | ![DHT22](dht22.jpg) | ![Battery and DHT22](battery.jpg) |
