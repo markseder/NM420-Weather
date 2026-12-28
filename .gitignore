@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+build/
+*.elf
+*.csv
+!NM420_Weather_25/partitions.csv
+*.bin
+!windows/NM420_Weather_25_full.bin
+NM420-v2-backups/
+*.sha256
+.env
